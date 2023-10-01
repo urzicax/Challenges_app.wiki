@@ -1,6 +1,6 @@
 **Welcome to the Challenges_app wiki!**
 
-_**!!! THIS PROJECT PRIORITIZES MENTAL HEALTH AND MOTIVATION TO DO NEW THINGS !!!**_
+_**!!! THIS PROJECT PRIORITIZES MENTAL HEALTH, MOTIVATION AND CURIOSITY TO DO NEW THINGS !!!**_ 
 
 So, this is a new project (using python), I think about this as a simple reminder (with challenges or ideas to do) when we're bored and want something to do. 
 
